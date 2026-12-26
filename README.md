@@ -1,7 +1,15 @@
-# Employee_basic_analysis
-# this program makes you add employees, view them, delete them, update them, and make some analysis as well
+# Employee Management System
 
-Explore the code and have fun with it, you can use it on your small business as your employee list 
-You can analyze deductions and raises from the KPIs you add to your employees, lowest KPI: 0, highest KPI: 0.99
-The raises are calculated if the KPI is greater than 0.50 , and raise by 30%
-The deductions are calculated if the KPI is lower 0.50 and deduce 30%
+A Python terminal app for managing employee records.
+
+## Features
+- Add, view, update, delete, search and sort employees
+- Import from Excel or CSV, with data cleaning and duplicate removal
+- KPI-based salary raises and deductions
+- Top and worst performer analysis
+
+## How to run
+```
+pip install -r requirements.txt
+python Employees.py
+```
